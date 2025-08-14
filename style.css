@@ -1,0 +1,185 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    min-height: 100vh;
+    font-family: "League Spartan", sans-serif;
+    font-size: 15px;
+    background-color: hsl(0, 0%, 100%);
+    color: hsl(303, 10%, 53%);
+    background: url(/images/bg-pattern-top-desktop.svg) top left,url(/images/bg-pattern-bottom-desktop.svg)bottom right;
+    background-repeat: no-repeat;
+}
+.wrapper
+{
+    max-width: 1400px;
+     display: flex;
+    /* justify-content: center; */
+    align-items: center;
+    padding: 100px;
+    
+}
+.container
+{
+    max-width: 1400px;
+   
+   
+}
+.topcontainer
+{
+    display: flex;
+    gap:4rem;
+}
+.reviewstar,.reportguru,.besttech
+{
+    width: 110%;
+    height: 50px;
+    background-color: hsl(300, 24%, 96%);
+    display: flex;
+    gap:1.5rem;
+    padding: 10px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+}
+.reportguru
+{
+    position: absolute;
+left:70px;
+top:70px;
+}
+.besttech
+{
+    position: absolute;
+left:120px;
+top:150px;
+}
+
+h1{
+    color: hsl(300, 43%, 22%);
+    font-size: 3rem;
+    margin-bottom: 30px;
+    font-weight: 700;
+}
+.left p{
+    color: hsl(303, 10%, 53%);
+    line-height: 1.5;
+    font-size: 15px;
+    font-weight: 400;
+}
+.right
+{
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    position:relative;
+}
+.avatar1,.avatar2,.avatar3
+{
+width: 280px;
+    height: 250px;
+    background-color: hsl(300, 43%, 22%);
+    border-radius: 7px;
+    margin: 10px;
+    padding: 30px;
+    margin-top: 20px;
+}
+.avatar2
+{
+    position: absolute;
+    left: 380px;
+    top:10%;
+}
+.avatar3
+{
+    position: absolute;
+    left: 760px;
+    top:20%;
+}
+.img_avatar img{
+    border-radius: 50%;
+    width: 20%;
+    display: block;
+}
+.img_avatar2 img{
+     border-radius: 50%;
+    width: 20%;
+    display: block;
+}
+.img_avatar3 img{
+     border-radius: 50%;
+    width: 20%;
+    display: block;
+}
+.img_avatar3
+{
+     display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    margin-bottom: 20px;
+}
+.img_avatar2
+{
+       display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    margin-bottom: 20px;
+}
+.img_avatar
+{
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    margin-bottom: 20px;
+}
+.avatarname
+{
+    color:hsl(300, 24%, 96%);
+    font-size: 15px;
+    font-weight: 300;
+    line-height: 1.5;
+}
+.avartarprof
+{
+    color: hsl(333, 80%, 67%);
+
+}
+.description
+{
+    color: hsl(300, 24%, 96%);
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.5;
+}
+.avatarcontainer
+{
+    display: flex;
+    position: relative;
+}
+@media (max-width:768px)
+{
+   .topcontainer
+   {
+    flex-direction: column;
+   }
+.reportguru,.besttech,.avatar2,.avatar3
+{
+    position: unset;
+}
+.avatarcontainer
+{
+    flex-direction: column;
+}
+.left
+{
+    text-align: center;
+}
+ .wrapper
+ {
+    padding: 10px;
+    /* margin: 10px 0px 10px 0px; */
+ }  
+}
